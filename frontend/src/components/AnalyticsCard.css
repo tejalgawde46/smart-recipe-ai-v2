@@ -1,0 +1,79 @@
+.analytics-card {
+  background: linear-gradient(145deg, #fff6f6, #ffe5e5);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.analytics-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ff4c61;
+  text-align: center;
+}
+
+.card-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  background: #fff0f5;
+  padding: 15px 20px;
+  border-radius: 12px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.stat:hover {
+  transform: translateY(-3px);
+  background: #ffe5e5;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-right: 15px;
+}
+
+.label {
+  display: block;
+  font-weight: 500;
+  color: #555;
+}
+
+.value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ff4c61;
+}
+
+/* Compact version for home page */
+.analytics-card.compact {
+  padding: 15px;
+}
+
+.analytics-card.compact .card-title {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.analytics-card.compact .stat {
+  padding: 10px 12px;
+}
+
+.analytics-card.compact .stat-icon {
+  font-size: 1.5rem;
+}
+
+.analytics-card.compact .value {
+  font-size: 1rem;
+}

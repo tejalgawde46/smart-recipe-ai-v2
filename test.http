@@ -1,0 +1,196 @@
+### Get all recipes
+GET http://localhost:5000/api/recipes
+
+
+### Add recipe 1
+POST http://localhost:5000/api/recipes
+Content-Type: application/json
+
+{
+  "name": "Maggi",
+  "ingredients": ["Maggi noodles", "water", "masala"],
+  "instructions": "Boil water, add noodles and masala, cook 2 minutes",
+  "cuisine": "Indian",
+  "mood": "lazy",
+  "difficulty": "easy",
+  "nutrition": {
+    "calories": 200,
+    "protein": 5,
+    "carbs": 30,
+    "fat": 5
+  }
+}
+
+
+### Add recipe 2
+POST http://localhost:5000/api/recipes
+Content-Type: application/json
+
+{
+  "name": "Tomato Onion Sabzi",
+  "ingredients": ["onion","tomato","oil","salt"],
+  "instructions": "Fry onion, add tomato, cook well.",
+  "cuisine": "Indian",
+  "mood": "home",
+  "difficulty": "easy",
+  "nutrition": {
+    "calories": 120,
+    "protein": 3,
+    "carbs": 10,
+    "fat": 7
+  }
+}
+
+### Add recipe 3
+POST http://localhost:5000/api/recipes
+Content-Type: application/json
+
+{
+ "name": "Paneer Bhurji",
+ "ingredients": ["paneer","onion","tomato","spices"],
+ "instructions": "Cook onion, add tomato and paneer.",
+ "cuisine": "Indian",
+ "mood": "home",
+ "difficulty": "easy",
+ "nutrition": {
+   "calories": 450,
+   "protein": 25,
+   "carbs": 10,
+   "fat": 30
+ }
+}
+
+### Add recipe 4
+POST http://localhost:5000/api/recipes
+Content-Type: application/json
+
+{
+ "name": "Vegetable Pulao",
+ "ingredients": ["rice","carrot","peas","spices"],
+ "instructions": "Cook rice with vegetables and spices.",
+ "cuisine": "Indian",
+ "mood": "family",
+ "difficulty": "medium",
+ "nutrition": {
+   "calories": 350,
+   "protein": 8,
+   "carbs": 55,
+   "fat": 8
+ }
+}
+
+### Add recipe 5
+POST http://localhost:5000/api/recipes
+Content-Type: application/json
+
+{
+ "name": "Omelette",
+ "ingredients": ["egg","salt","pepper","oil"],
+ "instructions": "Beat eggs and fry in pan.",
+ "cuisine": "global",
+ "mood": "quick",
+ "difficulty": "easy",
+ "nutrition": {
+   "calories": 200,
+   "protein": 14,
+   "carbs": 2,
+   "fat": 15
+ }
+}
+
+### Delete recipe
+DELETE http://localhost:5000/api/recipes/69b2bd20add10bab674c00ae
+
+
+### Search recipe by ingredient
+GET http://localhost:5000/api/recipes/search?ingredient=masala
+
+
+### Search recipe by matching ingredients
+GET http://localhost:5000/api/recipes/match?ingredients=masala,water
+
+
+### Search recipe by multiple ingredients
+GET http://localhost:5000/api/recipes/find?ingredients=onion,tomato
+
+
+### AI Recipe Generator
+POST http://localhost:5000/api/ai/generate-recipe
+Content-Type: application/json
+
+{
+  "ingredients": "egg, bread, cheese"
+}
+
+
+### AI Cooking Assistant Chatbot
+POST http://localhost:5000/api/ai/ask
+Content-Type: application/json
+
+{
+  "question": "How long to boil pasta?"
+}
+
+### Nutrition Goal Optimizer
+GET http://localhost:5000/api/nutrition/goal?type=high-protein
+
+### Nutrition Goal Optimizer
+GET http://localhost:5000/api/nutrition/goal?type=low-carb
+
+### Nutrition Goal Optimizer
+GET http://localhost:5000/api/nutrition/goal?type=low-fat
+
+### Nutrition Goal Optimizer
+GET http://localhost:5000/api/nutrition/goal?type=high-energy
+
+### Generate Weekly Meal Plan
+GET http://localhost:5000/api/meal-planner/weekly
+
+### Generate Grocery List
+GET http://localhost:5000/api/meal-planner/grocery-list
+
+### Get Trending Recipes
+GET http://localhost:5000/api/trending
+
+### Voice Search
+POST http://localhost:5000/api/voice/search
+Content-Type: application/json
+
+{
+ "query": "tomato onion recipe"
+}
+
+### Personalized Recommendation 1
+GET http://localhost:5000/api/recommend?preference=high-protein
+
+### Personalized Recommendation 2
+GET http://localhost:5000/api/recommend?preference=quick
+
+### Personalized Recommendation 3
+GET http://localhost:5000/api/recommend?preference=healthy
+
+### Similar Recipes
+GET http://localhost:5000/api/similar-recipes/69b2d71b0db6fc05b0b28037
+
+### Get All Cuisines
+GET http://localhost:5000/api/cuisine
+
+### Get Recipes by Cuisine
+GET http://localhost:5000/api/cuisine/Indian
+
+### Recipe Analytics
+GET http://localhost:5000/api/analytics
+
+### Generate Grocery List
+POST http://localhost:5000/api/grocery
+Content-Type: application/json
+
+{
+ "mealPlan": {
+   "Monday": {
+     "breakfast": "Omelette",
+     "lunch": "Vegetable Pulao",
+     "dinner": "Paneer Bhurji"
+   }
+ }
+}

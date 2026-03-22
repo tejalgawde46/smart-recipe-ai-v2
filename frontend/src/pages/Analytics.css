@@ -1,0 +1,71 @@
+.analytics-page {
+  min-height: 100vh;
+  background: linear-gradient(rgba(244, 212, 212, 0.227), rgba(255, 255, 255, 0.078)),
+              url('https://i.pinimg.com/originals/57/0e/d5/570ed5235d079942b046e31500f3af87.gif');
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.analytics-hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.analytics-hero h1 {
+  font-size: 2.5rem;
+  color: #f77a88;
+  margin-bottom: 10px;
+}
+
+.analytics-hero p {
+  font-size: 1.2rem;
+  color: #e9e3f0;
+}
+
+/* Big central analytics card */
+.main-analytics-card {
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+}
+
+/* Sections for Top and Most Favorited */
+.analytics-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.analytics-section {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.analytics-section:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.analytics-section h2 {
+  margin-bottom: 15px;
+  color: #ff4c61;
+}
+
+.analytics-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.analytics-section li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.placeholder-text {
+  font-style: italic;
+  color: #888;
+}

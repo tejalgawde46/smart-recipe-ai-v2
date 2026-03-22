@@ -1,0 +1,84 @@
+.grocery-page {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url("https://cdn.shopify.com/s/files/1/1426/3142/files/GIF_panda_480x480.gif?v=1655215320");
+  background-size: cover;
+  background-position: center;
+}
+
+.grocery-container {
+  max-width: 700px;
+  margin: auto;
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.grocery-container h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.grocery-container p {
+  margin-bottom: 25px;
+}
+
+.grocery-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.grocery-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.grocery-input button {
+  padding: 12px 18px;
+  background: #ff6b81;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.grocery-input button:hover {
+  background: #ff4c61;
+}
+
+.grocery-list {
+  list-style: none;
+  padding: 0;
+}
+
+.grocery-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: #fff0f5;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.grocery-item button {
+  background: #ff4c61;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+
+.clear-btn {
+  margin-top: 20px;
+  background: #e63939;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
